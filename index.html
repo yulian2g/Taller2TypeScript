@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TV Series</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    #detail-img {
+        object-fit: cover;
+        height: 300px;
+        width: 100%;
+        display: block;
+        background-color: #f8f9fa;
+    }
+    .serie-link { cursor: pointer; }
+    .card { min-height: 400px; }
+  </style>
+</head>
+<body>
+  <div class="container mt-4">
+    <div class="bg-info text-white p-3 mb-3">TV Series</div>
+
+    <div class="row">
+      <div class="col-md-8">
+        <table class="table table-striped table-hover">
+          <thead class="thead-light">
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Channel</th>
+              <th>Seasons</th>
+            </tr>
+          </thead>
+          <tbody id="series-body"></tbody>
+        </table>
+        <div id="avg-container" class="mt-2"></div>
+      </div>
+
+      <div class="col-md-4">
+        <div id="series-detail">
+          <div class="card">
+            <img id="detail-img" src="" class="card-img-top" alt="">
+            <div class="card-body">
+              <h5 id="detail-title" class="card-title">Seleccione una serie</h5>
+              <p id="detail-desc" class="card-text small text-muted">Haga clic en el nombre de una serie para ver los detalles acá.</p>
+              <a id="detail-link" href="#" target="_blank" class="card-link" style="display:none"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>

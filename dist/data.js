@@ -1,0 +1,10 @@
+import { Serie } from './serie.js';
+
+export const series = [
+    new Serie(1, "Breaking Bad", "AMC", 5, "Set and filmed in Albuquerque, New Mexico, the series tells the story of Walter White, a struggling and depressed high school chemistry teacher who is diagnosed with lung cancer", 2008, "https://www.imdb.com/title/tt0903747/", "https://i.ytimg.com/vi/iiXGFFPHtCA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDSVE2KNxuXd9pm67LZIHoSBhM2fg"),
+    new Serie(2, "Orange Is the New Black", "Netflix", 6, "The series begins revolving around Piper Chapman, a woman in her thirties living in New York City who is sentenced to 15 months in Litchfield Penitentiary", 2013, "https://www.imdb.com/title/tt2372162/", "https://es.web.img3.acsta.net/pictures/18/09/20/06/42/4773589.jpg"),
+    new Serie(3, "Game of Thrones", "HBO", 7, "Seven noble families fight for control of the mythical land of Westeros...", 2011, "https://www.imdb.com/title/tt0944947/", "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/4f6b4985-2dc9-4ab6-ac79-d60f0860b0ac/aa9e025f30aea3e2039222dc489d4105ae3772ee.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=1024&w=1024"),
+    new Serie(4, "The Big Bang Theory", "CBS", 12, "The series is centered on five characters living in Pasadena...", 2007, "https://www.imdb.com/title/tt0898266/", "https://static-blogs.diariovasco.com/wp-content/uploads/sites/37/2019/05/general.jpeg"),
+    new Serie(5, "Sherlock", "BBC", 4, "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.", 2010, "https://www.imdb.com/title/tt1475582/", "https://resizing.flixster.com/8nJUFmVSfYuWfAA6LVmGqJc4UH8=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8992561_b_h10_aa.jpg"),
+    new Serie(6, "A Very English Scandal", "BBC", 2, "A British television drama based on the 1976–79 Jeremy Thorpe scandal.", 2018, "https://www.imdb.com/es/title/tt6938856/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_a%2520very%2520englis", "https://cdn.hmv.com/r/w-640/hmv/files/03/0384eac2-1842-4317-8fcb-041c745e5356.jpg")
+];
